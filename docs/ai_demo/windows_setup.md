@@ -1,256 +1,117 @@
-# Codex CLI – Windows Setup Guide (Classroom Version)
+[EECS 183 Lectures](../)
+
+# Codex in the ChatGPT App – Windows Setup Guide (Classroom Version)
 
 ## 🎯 Goal
-By the end of this guide, you will:
-- Install Codex CLI
-- Sign in
-- Open your Downloads folder in PowerShell
-- Be ready to use Codex
+
+By the end of this guide you will have:
+
+- A free ChatGPT account
+- The ChatGPT desktop app installed
+- Codex selected in the app and ready for the demo
+
+No PowerShell, Node.js, or paid plan is needed.
 
 ---
 
-## ⚠️ Before You Start
+## 📋 Before You Start
 
-You will need:
-- A ChatGPT account (free or paid)
-
-At the time these instructions were written, a free ChatGPT account should be enough for this demo.
-If Codex access is unavailable, ask your instructor before continuing.
-We are using OpenAI Codex because it has the easiest minimum setup at this time.
-
-Codex works best on Windows 11. A recent, fully updated Windows 10 computer may work, but older Windows 10 computers are more likely to have problems.
+- **Windows 11** is recommended. An up-to-date Windows 10 should also work.
+- A **free** ChatGPT account is enough for this demo.
+- You do **not** need administrator access.
 
 ---
 
-## Create a Free ChatGPT Account
+## ⚙️ Step 1: Create a Free ChatGPT Account
 
-1. Go to https://chatgpt.com
+1. Go to [chatgpt.com](https://chatgpt.com)
 2. Click **Sign up**
-3. Create an account using email, Google, Apple, or Microsoft
-4. Complete the verification steps if prompted
-5. Stop once you can sign in to ChatGPT in your browser
+3. Sign up with email, Google, Apple, or Microsoft
+4. Complete any verification steps
+
+👉 Already have an account? Skip to Step 2.
 
 ---
 
-## ⚙️ Step 1 — Open PowerShell
+## ⚙️ Step 2: Install the ChatGPT Desktop App
 
-1. Click the **Start Menu**
-2. Type: `PowerShell`
-3. Click **Windows PowerShell** or **PowerShell**
+1. Go to [chatgpt.com/download](https://chatgpt.com/download)
+2. Choose the **Windows** version (this opens the Microsoft Store)
+3. Click **Get** or **Install**
+4. Wait for the install to finish
 
-You should see something like:
+### ⚠️ Already have an older ChatGPT app?
 
-```
-PS C:\Users\YourName>
-```
-
----
-
-## ⚙️ Step 2 — Check if Codex Is Already Installed
-
-In PowerShell, type:
-
-```
-codex.cmd --version
-```
-
-Press Enter
-
-### ✅ If you see a version number
-Example:
-```
-codex-cli 0.97.0
-```
-
-👉 Skip to Step 6
+The app that includes Codex was released in July 2026. If your app has no **Codex** option in Step 5, open the **Microsoft Store**, go to **Downloads** (or **Library**), and update ChatGPT.
 
 ---
 
-### ❌ If you see "not recognized"
-👉 Continue to Step 3
+## ⚙️ Step 3: Open the App
+
+1. Open the **Start Menu**
+2. Type `ChatGPT`
+3. Press **Enter**
 
 ---
 
-## ⚙️ Step 3 — Check if Node.js Is Installed
+## ⚙️ Step 4: Sign In
 
-In PowerShell, type:
-
-```
-node -v
-```
-
-Press Enter
-
-Then type:
-
-```
-npm.cmd -v
-```
-
-Press Enter
+1. Click **Log in**
+2. Finish signing in using the account from Step 1 (a browser window may open)
+3. Return to the app when it says you are signed in
 
 ---
 
-### ✅ If you see version numbers
-Example:
-```
-v20.x.x
-10.x.x
-```
+## ⚙️ Step 5: Switch to Codex
 
-👉 Continue to Step 5
+1. Find the **ChatGPT** dropdown at the top of the sidebar
+2. Select **Codex**
 
----
+### ✅ If you see Codex
 
-### ❌ If you see "not recognized"
-👉 You need to install Node.js → go to Step 4
+You are set. Continue to Step 6.
 
----
+### ❌ If there is no Codex option
 
-## ⚙️ Step 4 — Install Node.js
-
-1. Go to:
-   https://nodejs.org
-
-2. Download the **LTS version**
-
-3. Run the installer
-
-4. Follow all installation steps
+- Update the app (see Step 2)
+- Close the app completely and reopen it
+- If it is still missing, your account may not have access yet 👉 pair up with a neighbor
 
 ---
 
-### 🔁 After installing:
-1. Close PowerShell
-2. Reopen PowerShell
-3. Run again:
+## ⚙️ Step 6: Set Permissions
 
-```
-node -v
-npm.cmd -v
-```
+1. Look just below the message box for the permissions control
+2. Select **Ask for approval**
 
-👉 Make sure both commands show version numbers
+This means Codex must ask you before it does anything outside the folder you give it.
 
----
+👉 Do **not** choose **Full access**.
 
-## ⚙️ Step 5 — Install Codex CLI
+### If you see a sandbox setup prompt
 
-In PowerShell, run:
-
-```
-npm.cmd install -g @openai/codex
-```
-
-Wait for installation to complete
+Follow the prompt. If it offers a choice, pick the option that does **not** require administrator access. Wording may vary.
 
 ---
 
-## ⚙️ Step 6 — Verify Codex Installation
+## 🛠 Common Issues
 
-Run:
+### The Microsoft Store will not open or install
 
-```
-codex.cmd --version
-```
-
-You should see a version number
-
----
-
-### ❌ If you see "not recognized"
-- Close PowerShell
-- Reopen it
-- Try again
-
-If it still does not work, the installation may not have completed successfully.
-
----
-
-## ⚙️ Step 7 — Open Your Downloads Folder
-
-In PowerShell, type:
-
-```
-cd $HOME\Downloads
-```
-
-Press Enter
-
----
-
-## ⚙️ Step 8 — Start Codex
-
-Run:
-
-```
-codex.cmd
-```
-
----
-
-## ⚙️ Step 9 — Sign In
-
-When prompted, choose:
-
-👉 **Sign in with ChatGPT**
-
-Follow the browser login steps
-
----
-
-## ⚙️ Step 10 — Sandbox Setup
-
-If prompted to choose a sandbox:
-
-👉 Choose the **non-admin** or **unelevated** option if you do not have administrator access.
-
-The exact wording may vary slightly.
-
----
-
-## ⚙️ Step 11 — Continue to the Demo
-
-Codex should now be running from your Downloads folder.
-
-Continue to the demo instructions.
-
----
-
-## ⚠️ Common Issues
-
-### "node is not recognized"
-→ Node.js is not installed correctly
-
----
-
-### "npm.ps1 cannot be loaded because running scripts is disabled"
-→ Use `npm.cmd` instead of `npm`
-
----
-
-### "codex is not recognized"
-→ Install Codex first, then restart PowerShell if needed
-
----
-
-### "codex.ps1 cannot be loaded because running scripts is disabled"
-→ Use `codex.cmd` instead of `codex`
-
----
+Try signing in to the Store with any Microsoft account, then install again. If that fails, pair up with a neighbor.
 
 ### Login problems
-→ Make sure you completed browser login
+
+Make sure you finished the login in the browser window, then return to the app.
+
+### "You've reached your limit"
+
+Free accounts have a small Codex allowance. Wait for it to reset, or follow along with a neighbor.
 
 ---
 
-### Install errors
-→ If `npm.cmd install -g @openai/codex` fails, ask your instructor for help before continuing
+## ➡️ Next Step
 
----
+[Continue to the Agent Demo](agent_demo.html)
 
-## Next Step
-
-[Continue to the Agent Demo](agent_demo.md)
-
-[Back to AI Demo Overview](index.md)
+[Back to AI Demo Overview](./)

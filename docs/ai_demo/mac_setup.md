@@ -1,252 +1,157 @@
-# Codex CLI – Mac Setup Guide (Classroom Version)
+[EECS 183 Lectures](../)
+
+# Codex in the ChatGPT App – Mac Setup Guide (Classroom Version)
 
 ## 🎯 Goal
-By the end of this guide, you will:
-- Install Codex CLI
-- Sign in
-- Open your Downloads folder in Terminal
-- Be ready to use Codex
+
+By the end of this guide you will have:
+
+- A free ChatGPT account
+- The ChatGPT desktop app installed
+- Codex selected in the app and ready for the demo
+
+No Terminal, Node.js, or paid plan is needed.
 
 ---
 
-## ⚠️ Before You Start
+## 📋 Before You Start
 
-You will need:
-- A ChatGPT account (free or paid)
+- You need **macOS 14 (Sonoma) or later**. Apple Silicon and Intel Macs both work.
+- To check: click the **Apple menu** > **About This Mac** and look at the macOS version.
+- A **free** ChatGPT account is enough for this demo.
 
-At the time these instructions were written, a free ChatGPT account should be enough for this demo.
-If Codex access is unavailable, ask your instructor before continuing.
-We are using OpenAI Codex because it has the easiest minimum setup at this time.
+👉 If your Mac is on macOS 13 or earlier and cannot update, pair up with a neighbor for the demo.
 
 ---
 
-## Create a Free ChatGPT Account
+## ⚙️ Step 1: Create a Free ChatGPT Account
 
-1. Go to https://chatgpt.com
+1. Go to [chatgpt.com](https://chatgpt.com)
 2. Click **Sign up**
-3. Create an account using email, Google, Apple, or Microsoft
-4. Complete the verification steps if prompted
-5. Stop once you can sign in to ChatGPT in your browser
+3. Sign up with email, Google, Apple, or Microsoft
+4. Complete any verification steps
+
+👉 Already have an account? Skip to Step 2.
 
 ---
 
-## ⚙️ Step 1 — Open Terminal
+## ⚙️ Step 2: Download the ChatGPT Desktop App
 
-1. Press **Command (⌘) + Space**
-2. Type: `Terminal`
-3. Press Enter
+1. Go to [chatgpt.com/download](https://chatgpt.com/download)
+2. Download the **macOS** version
+3. Open the downloaded `.dmg` file
+4. Drag **ChatGPT** into your **Applications** folder
 
-You should see something like:
+### ⚠️ Already have an older ChatGPT app?
 
-```
-username@computer ~ %
-```
-
----
-
-## ⚙️ Step 2 — Check if Codex Is Already Installed
-
-In Terminal, type:
-
-```
-codex --version
-```
-
-Press Enter
-
-### ✅ If you see a version number
-Example:
-```
-codex-cli 0.97.0
-```
-
-👉 Skip to Step 6
+The app that includes Codex was released in July 2026. If your app has no **Codex** option in Step 5, download the current version from the link above.
 
 ---
 
-### ❌ If you see "command not found"
-👉 Continue to Step 3
+## ⚙️ Step 3: Open the App
+
+1. Press **Command + Space**, type `ChatGPT`, and press **Enter**
+2. If macOS asks whether you want to open an app downloaded from the internet, click **Open**
 
 ---
 
-## ⚙️ Step 3 — Check if Node.js Is Installed
+## ⚙️ Step 4: Sign In
 
-In Terminal, type:
+1. Click **Log in**
+2. Finish signing in using the account from Step 1 (a browser window may open)
+3. Return to the app when it says you are signed in
+
+### ✅ If the app shows you are signed in
+
+Continue to Step 5.
+
+### ❌ If Safari says "Safari can't open the page"
+
+You may see this message after logging in:
 
 ```
-node -v
+Navigation failed because the request was for an HTTP URL with HTTPS-Only enabled
 ```
 
-Press Enter
+Your login worked. Safari is blocking the last step, which sends the result back to the app on your own computer. The address in Safari will start with `http://localhost`. This only happens if a Safari security setting is turned on.
 
-Then type:
+👉 Try these in order. Stop as soon as one works.
 
-```
-npm -v
-```
+**Fix 1: Reload the address yourself**
 
-Press Enter
+1. Leave the error page open
+2. Click once in Safari's address bar so the whole address is selected
+3. Press **Return**
+4. Go back to the ChatGPT app
+
+Do this right away. The login code in the address expires after a short time.
+
+**Fix 2: Sign in with a different browser**
+
+If you have Chrome or Firefox installed:
+
+1. Go back to the ChatGPT app and click **Log in** again
+2. When the login page opens in Safari, copy the address from the address bar
+3. Paste it into Chrome or Firefox and finish signing in there
+
+**Fix 3: Turn the Safari setting off for a minute**
+
+1. In Safari, choose **Safari** > **Settings**
+2. Click **Security** (on some versions it is under **Advanced**)
+3. Uncheck **Warn before connecting to a website over HTTP**
+4. Go back to the ChatGPT app and click **Log in** again
+5. After you are signed in, turn the setting back on
 
 ---
 
-### ✅ If you see version numbers
-Example:
-```
-v20.x.x
-10.x.x
-```
+## ⚙️ Step 5: Switch to Codex
 
-👉 Continue to Step 5
+1. Find the **ChatGPT** dropdown at the top of the sidebar
+2. Select **Codex**
 
----
+### ✅ If you see Codex
 
-### ❌ If you see "command not found"
-👉 You need to install Node.js → go to Step 4
+You are set. Continue to Step 6.
 
----
+### ❌ If there is no Codex option
 
-## ⚙️ Step 4 — Install Node.js
-
-1. Go to:
-   https://nodejs.org
-
-2. Download the **LTS version**
-
-3. Open the downloaded file
-
-4. Follow all installation steps
+- Make sure you installed the current app (see Step 2)
+- Quit the app completely (**Command + Q**) and reopen it
+- If it is still missing, your account may not have access yet 👉 pair up with a neighbor
 
 ---
 
-### 🔁 After installing:
-1. Close Terminal
-2. Reopen Terminal
-3. Run again:
+## ⚙️ Step 6: Set Permissions
 
-```
-node -v
-npm -v
-```
+1. Look just below the message box for the permissions control
+2. Select **Ask for approval**
 
-👉 Make sure both commands now show version numbers
+This means Codex must ask you before it does anything outside the folder you give it.
+
+👉 Do **not** choose **Full access**.
 
 ---
 
-## ⚙️ Step 5 — Install Codex CLI
+## 🛠 Common Issues
 
-In Terminal, run:
+### "ChatGPT can't be opened" or the app will not install
 
-```
-npm install -g @openai/codex
-```
-
-If you get a permissions error, run:
-
-```
-sudo npm install -g @openai/codex
-```
-
-Type your computer password if prompted. The password may not appear while you type.
-
-Wait for installation to complete
-
----
-
-## ⚙️ Step 6 — Verify Codex Installation
-
-Run:
-
-```
-codex --version
-```
-
-You should see a version number
-
----
-
-### ❌ If you see "command not found"
-- Close Terminal
-- Reopen Terminal
-- Try again
-
-If it still does not work, the installation may not have completed successfully.
-
----
-
-## ⚙️ Step 7 — Open Your Downloads Folder
-
-In Terminal, type:
-
-```
-cd ~/Downloads
-```
-
-Press Enter
-
----
-
-## ⚙️ Step 8 — Start Codex
-
-Run:
-
-```
-codex
-```
-
----
-
-## ⚙️ Step 9 — Sign In
-
-When prompted, choose:
-
-👉 **Sign in with ChatGPT**
-
-Follow the browser login steps
-
----
-
-## ⚙️ Step 10 — Sandbox Setup
-
-If prompted to choose a sandbox:
-
-👉 Choose the **non-admin** option.
-
-The exact wording may vary slightly.
-
----
-
-## ⚙️ Step 11 — Continue to the Demo
-
-Codex should now be running from your Downloads folder.
-
-Continue to the demo instructions.
-
----
-
-## ⚠️ Common Issues
-
-### "node: command not found"
-→ Node.js is not installed correctly
-
----
-
-### "codex: command not found"
-→ Install Codex first, then restart Terminal if needed
-
----
+Your macOS version is probably older than 14. Check **Apple menu** > **About This Mac**.
 
 ### Login problems
-→ Make sure you completed browser login
+
+Make sure you finished the login in the browser window, then return to the app.
+
+If Safari shows "Safari can't open the page" or keeps sending you back to the login screen, see the fixes in Step 4.
+
+### "You've reached your limit"
+
+Free accounts have a small Codex allowance. Wait for it to reset, or follow along with a neighbor.
 
 ---
 
-### Install errors
-→ If `npm install -g @openai/codex` has a permissions error, try `sudo npm install -g @openai/codex`
+## ➡️ Next Step
 
----
+[Continue to the Agent Demo](agent_demo.html)
 
-## Next Step
-
-[Continue to the Agent Demo](agent_demo.md)
-
-[Back to AI Demo Overview](index.md)
+[Back to AI Demo Overview](./)

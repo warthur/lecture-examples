@@ -1,18 +1,9 @@
----
-layout: spec
----
+[EECS 183 Lectures](../)
 
-AI Demo
-=======
+# AI Demo
 
-This page collects the published materials for the AI demo lecture.
+Use the setup guide for your computer, then continue to the agent demo.
 
-## Lecture Materials
-
-* [Mac Setup](mac_setup.md)
-* [Windows Setup](windows_setup.md)
-* [Agent Demo](agent_demo.md)
-
-## Notes
-
-Use the setup guide that matches your computer, then continue to the agent demo instructions.
+- [Mac Setup](mac_setup.html)
+- [Windows Setup](windows_setup.html)
+- [Agent Demo](agent_demo.html)
