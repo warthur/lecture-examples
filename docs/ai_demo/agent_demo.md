@@ -17,7 +17,7 @@ Use an AI agent that works directly on files on your computer. You will:
 
 ## ⚙️ Step 1: Download and Unzip the Demo Files
 
-1. Download `demo-files.zip` from the course site
+1. Download the demo files: [demo-files.zip](demo-files.zip)
 2. Unzip it inside your **Downloads** folder
    - **Mac:** double-click the zip file
    - **Windows:** right-click the zip file > **Extract All** > **Extract**

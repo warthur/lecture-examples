@@ -73,18 +73,22 @@ You may see this message after logging in:
 Navigation failed because the request was for an HTTP URL with HTTPS-Only enabled
 ```
 
-Your login worked. Safari is blocking the last step, which sends the result back to the app on your own computer. The address in Safari will start with `http://localhost`. This only happens if a Safari security setting is turned on.
+Your login worked. Safari is blocking the last step, which sends the result back to the app on your own computer. The address in Safari will start with `http://127.0.0.1` or `http://localhost`. This only happens if a Safari security setting is turned on.
 
 👉 Try these in order. Stop as soon as one works.
 
-**Fix 1: Reload the address yourself**
+**Fix 1: Add the page to your Reading List**
 
 1. Leave the error page open
-2. Click once in Safari's address bar so the whole address is selected
-3. Press **Return**
+2. Move your pointer over the left end of Safari's address bar
+3. Click the **+** in a circle (**Add page to Reading List**)
 4. Go back to the ChatGPT app
 
+![Safari's address bar with the Add page to Reading List button circled](safari_reading_list.png)
+
 Do this right away. The login code in the address expires after a short time.
+
+👉 No **+** button? Choose **Bookmarks** > **Add to Reading List** from the menu bar instead.
 
 **Fix 2: Sign in with a different browser**
 
